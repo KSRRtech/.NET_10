@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  catalog:
+    build: ./src/Services/CatalogService
+    ports:
+      - "5250:80"
+  orders:
+    build: ./src/Services/OrdersService
+    ports:
+      - "5260:80"
+  api_gateway:
+    build: ./src/ApiGateway
+    ports:
+      - "5069:80"
+    depends_on:
+      - catalog
+      - orders

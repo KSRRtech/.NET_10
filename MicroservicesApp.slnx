@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ApiGateway/ApiGateway.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/">
+    <Project Path="src/Services/CatalogService/CatalogService.csproj" />
+    <Project Path="src/Services/OrdersService/OrdersService.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CatalogService.Tests/CatalogService.Tests.csproj" />
+    <Project Path="tests/OrdersService.Tests/OrdersService.Tests.csproj" />
+  </Folder>
+</Solution>
