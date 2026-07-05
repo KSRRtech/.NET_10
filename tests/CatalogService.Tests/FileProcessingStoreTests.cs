@@ -57,4 +57,26 @@ public class FileProcessingStoreTests
         Assert.Equal("TWO\nTHREE", updated!.TransformedContent);
         Assert.Equal("Processed 2 lines", updated.ProcessedOutput);
     }
+
+    [Fact]
+    public async Task GetAll_ReturnsItemsSortedByName()
+    {
+        var store = new FileProcessingStore();
+        await store.CreateAsync(new FileProcessingItem { Name = "z.txt", InputContent = "x" });
+        await store.CreateAsync(new FileProcessingItem { Name = "a.txt", InputContent = "y" });
+
+        var all = await store.GetAllAsync();
+
+        Assert.Equal(new[] { "a.txt", "z.txt" }, all.Select(i => i.Name));
+    }
+
+    [Fact]
+    public async Task UpdateAsync_NonexistentItem_ReturnsNull()
+    {
+        var store = new FileProcessingStore();
+
+        var updated = await store.UpdateAsync(Guid.NewGuid(), new FileProcessingItem { Name = "missing.txt", InputContent = "data" });
+
+        Assert.Null(updated);
+    }
 }

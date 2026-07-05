@@ -106,3 +106,4 @@ C:\Users\KSRR_11\OneDrive\Documents\GitHub\.NET_10\tests\CatalogService.Tests\ob
 C:\Users\KSRR_11\OneDrive\Documents\GitHub\.NET_10\tests\CatalogService.Tests\obj\Debug\net10.0\CatalogService.Tests.pdb
 C:\Users\KSRR_11\OneDrive\Documents\GitHub\.NET_10\tests\CatalogService.Tests\obj\Debug\net10.0\CatalogService.Tests.genruntimeconfig.cache
 C:\Users\KSRR_11\OneDrive\Documents\GitHub\.NET_10\tests\CatalogService.Tests\obj\Debug\net10.0\ref\CatalogService.Tests.dll
+C:\Users\KSRR_11\OneDrive\Documents\GitHub\.NET_10\tests\CatalogService.Tests\obj\Debug\net10.0\CatalogService.Tests.sourcelink.json

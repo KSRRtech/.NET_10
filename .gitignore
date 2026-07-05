@@ -1,0 +1,55 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.userosscache
+*.suo
+*.cache
+*.log
+*.vspscc
+*.vssscc
+*.dbmdl
+*.pfx
+*.publishsettings
+
+# Build outputs
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Test results
+TestResults/
+*/TestResults/
+
+# Local tool manifest caches
+.config/
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# NuGet
+*.nupkg
+packages/
+
+# User-specific files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Other
+*.pid
+*.seed
+*.orig

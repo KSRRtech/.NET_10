@@ -45,4 +45,26 @@ public class ProductStoreTests
         Assert.True(deleted);
         Assert.Null(fetched);
     }
+
+    [Fact]
+    public async Task GetAll_ReturnsProductsSortedByName()
+    {
+        var store = new InMemoryProductStore();
+        await store.CreateAsync(new Product { Name = "Zebra", Price = 10m, Stock = 1 });
+        await store.CreateAsync(new Product { Name = "Apple", Price = 5m, Stock = 2 });
+
+        var all = await store.GetAllAsync();
+
+        Assert.Equal(new[] { "Apple", "Zebra" }, all.Select(p => p.Name));
+    }
+
+    [Fact]
+    public async Task Update_NonexistentProduct_ReturnsNull()
+    {
+        var store = new InMemoryProductStore();
+
+        var result = await store.UpdateAsync(Guid.NewGuid(), new Product { Name = "Ghost", Price = 0m, Stock = 0 });
+
+        Assert.Null(result);
+    }
 }
